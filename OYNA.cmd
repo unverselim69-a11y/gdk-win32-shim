@@ -2,7 +2,7 @@
 setlocal EnableExtensions DisableDelayedExpansion
 title GTA VI - VIctory Launcher
 
-if not defined VICTORY_GAME_DIR set "VICTORY_GAME_DIR=C:\Users\megao\Desktop\GTAVI"
+if not defined VICTORY_GAME_DIR set "VICTORY_GAME_DIR=G:\getea 6\GTA.6.Recomp-InsaneRamZes\Game"
 set "GAME_EXE=%VICTORY_GAME_DIR%\game_scarlett_master.exe"
 set "RUNNER=%~dp0target\release\victory.exe"
 if not exist "%RUNNER%" set "RUNNER=%~dp0victory-3d-rtx-pareto-residency.exe"
